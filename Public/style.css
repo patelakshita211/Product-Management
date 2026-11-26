@@ -1,0 +1,237 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background-color: #F7F5EF;
+    color: #39483D;
+}
+
+/* Navigation Menu */
+.navbar {
+    background-color: #A3B6A1;
+    color: #FFFFFF;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    font-size: 24px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+}
+
+.menu a:hover {
+    color: #354C3C;
+}
+
+/* Main Container */
+.container {
+    width: 90%;
+    margin: 50px auto;
+    text-align: center;
+}
+
+.container h1 {
+    color: #526B57;
+    margin-bottom: 20px;
+}
+
+.container p {
+    margin-bottom: 25px;
+    color: #777D70;
+}
+
+/* Buttons */
+button {
+    background-color: #829B83;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    margin: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #526B57;
+}
+
+/* Forms */
+.form-container {
+    background-color: #FFFFFF;
+    width: 450px;
+    max-width: 100%;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #DDE3D8;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #D8E0D4;
+    border-radius: 7px;
+    background-color: #FCFCF8;
+}
+
+form textarea {
+    height: 100px;
+}
+
+form label {
+    display: block;
+    text-align: left;
+    margin-top: 10px;
+    color: #526B57;
+}
+
+/* Product Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin-top: 25px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #E5E9DF;
+    text-align: center;
+}
+
+th {
+    background-color: #A3B6A1;
+    color: white;
+}
+
+td img {
+    object-fit: cover;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+}
+
+
+/* Home Page Design */
+
+.home-buttons {
+    margin-top: 35px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.home-buttons a button {
+    padding: 14px 30px;
+    font-size: 16px;
+    border-radius: 30px;
+    letter-spacing: 0.5px;
+}
+
+.container h1 {
+    font-size: 36px;
+    margin-top: 80px;
+    color: #526B57;
+}
+
+.container p {
+    font-size: 18px;
+    margin-top: 15px;
+    color: #777D70;
+}
+
+
+/* Product List Design */
+
+table {
+    margin-top: 35px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px #DDE3D8;
+}
+
+th {
+    background-color: #829B83;
+    color: white;
+    padding: 15px;
+    font-weight: 600;
+}
+
+td {
+    padding: 14px;
+    color: #526B57;
+}
+
+tr:nth-child(even) {
+    background-color: #F7F8F3;
+}
+
+tr:hover {
+    background-color: #EEF2E9;
+}
+
+/* Edit Button */
+button {
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+/* Product Images */
+td img {
+    border-radius: 8px;
+    border: 2px solid #E5E9DF;
+}
+
+
+/* Edit and Delete Buttons */
+
+td button {
+    padding: 9px 18px;
+    border-radius: 20px;
+    font-size: 13px;
+    margin: 4px;
+}
+
+/* Edit Button - Sage Green */
+td button:first-child {
+    background-color: #829B83;
+    color: white;
+}
+
+td button:first-child:hover {
+    background-color: #526B57;
+}
+
+/* Delete Button - Soft Rose */
+td button:last-child {
+    background-color: #D99A9A;
+    color: white;
+}
+
+td button:last-child:hover {
+    background-color: #C46F76;
+}

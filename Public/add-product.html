@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Product</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h2>Product Management</h2>
+
+        <div class="menu">
+            <a href="index.html">Home</a>
+            <a href="index.html">Product List</a>
+            <a href="add-product.html">Add Product</a>
+        </div>
+    </nav>
+
+    <div class="container">
+
+        <h1>Add New Product</h1>
+
+        <div class="form-container">
+
+            <form id="productForm">
+
+                <input type="text" id="name" placeholder="Product Name" required>
+
+                <input type="text" id="category" placeholder="Category" required>
+
+                <input type="number" id="price" placeholder="Price" required>
+
+                <input type="number" id="quantity" placeholder="Quantity" required>
+
+                <textarea id="description" placeholder="Description"></textarea>
+
+                <label>Select Product Image:</label>
+                <input type="file" id="image" accept="image/*" required>
+
+                <button type="submit" id="saveBtn">
+                    Save Product
+                </button>
+
+                <a href="index.html">Back to Product List</a>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="add-product.js"></script>
+
+</body>
+
+</html>
